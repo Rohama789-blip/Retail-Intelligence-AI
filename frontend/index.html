@@ -1,15 +1,51 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Retail Intelligence AI</title>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Sora:wght@600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="Retail Intelligence AI — analytics, customer intelligence, policy search and agentic decision support.">
+  <title>Retail Intelligence AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<nav><h2>Retail Intelligence AI</h2><p>Retail analytics and decision intelligence</p><div id="menu"></div></nav>
-<main><header><h1 id="title"></h1><p id="subtitle"></p></header><div id="page" aria-live="polite"></div></main>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/plotly.js/2.35.2/plotly.min.js"></script>
-<script src="app.js"></script>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#overview" aria-label="Retail Intelligence home">
+        <span class="brand-mark"><span></span><span></span><span></span><span></span></span>
+        <span class="brand-copy"><strong>retail<span>IQ</span></strong><small>INTELLIGENCE PLATFORM</small></span>
+      </a>
+      <div class="workspace-switch"><span class="workspace-icon">R</span><span><b>Retail workspace</b><small>Pakistan · Production</small></span><span class="chevron">⌄</span></div>
+      <div class="nav-label">WORKSPACE</div>
+      <nav id="menu" aria-label="Main navigation"></nav>
+      <div class="sidebar-bottom">
+        <div class="system-card"><span class="pulse"></span><span><b>System operational</b><small>Analytics services ready</small></span></div>
+        <div class="profile"><div class="avatar">RI</div><span><b>Retail Intelligence</b><small>Business analyst</small></span><button class="icon-btn" id="helpBtn" aria-label="Help">?</button></div>
+      </div>
+    </aside>
+    <div class="main-shell">
+      <div class="mobile-top"><button class="icon-btn" id="menuToggle" aria-label="Open navigation">☰</button><strong>retail<span>IQ</span></strong><button class="icon-btn" id="mobileTheme" aria-label="Toggle theme">◐</button></div>
+      <header class="topbar">
+        <div class="breadcrumbs"><span>Workspace</span><span class="crumb-sep">/</span><b id="crumb">Overview</b></div>
+        <div class="top-actions">
+          <label class="global-search"><span>⌕</span><input id="globalSearch" placeholder="Search pages and actions..." aria-label="Search pages"><kbd>⌘ K</kbd></label>
+          <button class="icon-btn theme-btn" id="themeToggle" aria-label="Toggle light and dark mode" title="Toggle theme">◐</button>
+          <button class="icon-btn" id="refreshBtn" aria-label="Refresh current page" title="Refresh data">↻</button>
+          <span class="top-divider"></span><div class="top-avatar">RI</div>
+        </div>
+      </header>
+      <main class="content">
+        <div class="page-heading"><div><div class="eyebrow" id="eyebrow">BUSINESS OVERVIEW</div><h1 id="title">Executive overview</h1><p id="subtitle">A live view of sales performance, customer signals and operational health.</p></div><div class="heading-actions" id="headingActions"></div></div>
+        <div id="page" aria-live="polite"><div class="loading-state"><span class="spinner"></span>Loading workspace...</div></div>
+        <footer class="footer"><span>retailIQ <span class="footer-dot">·</span> Retail Intelligence Platform</span><span>Built for smarter decisions</span></footer>
+      </main>
+    </div>
+  </div>
+  <div class="toast-region" id="toasts" aria-live="polite"></div>
+  <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+  <script src="app.js"></script>
 </body>
 </html>
