@@ -1,6 +1,6 @@
 # BazaarPulse: Retail Intelligence AI Platform
 
-**Live Demo:** [Open Retail Intelligence AI](https://retail-intelligence-ai-rohamakulsoom789-7163.vercel.app)
+**Live Demo:** [Open Retail Intelligence AI](https://retail-intelligence-ai-app.vercel.app)
 
 AI-powered retail analytics and decision support for a Pakistani retailer. BazaarPulse turns sales data, customer reviews and company policies into dashboards, cited policy answers and recommendations.
 
@@ -45,7 +45,7 @@ Python, FastAPI, Pandas, NumPy, scikit-learn, LangGraph, ChromaDB, Sentence Tran
 git clone https://github.com/Rohama789-blip/Retail-Intelligence-AI.git
 cd Retail-Intelligence-AI/backend
 python -m venv venv
-venv\Scripts\activate          # macOS/Linux: source venv/bin/activate
+venv\\Scripts\\activate          # macOS/Linux: source venv/bin/activate
 pip install -r requirements.txt
 cp .env.example .env           # add your GEMINI_API_KEY
 uvicorn main:app --reload
@@ -62,7 +62,7 @@ Never commit your `.env` file.
 
 ## Deployment
 
-**Live application:** https://retail-intelligence-ai-rohamakulsoom789-7163.vercel.app
+**Live application:** https://retail-intelligence-ai-app.vercel.app
 
 `app.py` and `vercel.json` configure Vercel. Add `GEMINI_API_KEY` in the project's environment variables. The root `requirements.txt` leaves out ChromaDB and Sentence Transformers, so the Vercel build uses keyword search instead of semantic search.
 
