@@ -98,17 +98,9 @@ python -m pytest -q
 python validation.py
 ```
 
-## Screenshots
-
-_To be added: Executive Dashboard and AI Command Center._
-
 ## Limitations and future work
 
 - Keyword routing can miss unusual phrasing; an LLM router would help.
 - Classification needs a larger labelled validation set.
 - Chat history is stored only in the browser.
 
-## Author
-
-**Rohama Kulsoom**, Agentic AI & Data Solutions Developer, Karachi
-[GitHub](https://github.com/Rohama789-blip) | [LinkedIn](https://www.linkedin.com/in/rohama-k-0b420b3a6/) | [Portfolio](https://rk-ai-solutions.figma.site/)
