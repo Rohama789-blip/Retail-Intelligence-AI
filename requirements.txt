@@ -1,0 +1,8 @@
+fastapi
+pandas
+numpy
+plotly
+scikit-learn
+langgraph
+google-genai
+python-dotenv
