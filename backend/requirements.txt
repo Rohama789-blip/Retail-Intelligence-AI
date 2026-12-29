@@ -1,0 +1,12 @@
+pandas
+numpy
+plotly
+chromadb
+sentence-transformers
+langgraph
+google-genai
+python-dotenv
+pytest
+fastapi
+uvicorn
+scikit-learn

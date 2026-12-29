@@ -1,0 +1,1201 @@
+review_id,review_text,label,example_label,similarity,agrees
+1,The casing cracked during normal use.,Product Defect,Product Defect,0.6,True
+2,An accessory was missing.,Order Fulfillment,Order Fulfillment,0.46,True
+3,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+4,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+5,The power button is broken.,Product Defect,Billing,0.3,False
+6,My refund is still pending.,Billing,Billing,0.29,True
+7,My order arrived three days late.,Delivery,Delivery,0.28,True
+8,The courier never contacted me.,Delivery,Delivery,0.38,True
+9,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+10,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+11,Tracking stopped updating.,Delivery,Product Defect,0.29,False
+12,Great value for money.,Positive Feedback,Delivery,0.25,False
+13,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+14,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+15,The parcel arrived at the wrong address.,Delivery,Delivery,0.44,True
+16,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+17,I received a different colour.,Order Fulfillment,Order Fulfillment,0.52,True
+18,The invoice amount is incorrect.,Billing,Billing,0.59,True
+19,My order arrived three days late.,Delivery,Delivery,0.28,True
+20,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+21,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+22,The courier never contacted me.,Delivery,Delivery,0.38,True
+23,The courier never contacted me.,Delivery,Delivery,0.38,True
+24,The product keeps switching off.,Product Defect,Positive Feedback,0.44,False
+25,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+26,The courier never contacted me.,Delivery,Delivery,0.38,True
+27,The product keeps switching off.,Product Defect,Positive Feedback,0.44,False
+28,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+29,Great value for money.,Positive Feedback,Delivery,0.25,False
+30,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+31,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+32,The courier never contacted me.,Delivery,Delivery,0.38,True
+33,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+34,My order arrived three days late.,Delivery,Delivery,0.28,True
+35,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+36,The invoice amount is incorrect.,Billing,Billing,0.59,True
+37,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+38,The courier never contacted me.,Delivery,Delivery,0.38,True
+39,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+40,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+41,It overheats within minutes.,Product Defect,Unclassified,0.0,False
+42,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+43,Delivery was postponed twice.,Delivery,Billing,0.28,False
+44,The parcel arrived at the wrong address.,Delivery,Delivery,0.44,True
+45,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+46,My discount was not applied.,Billing,Billing,0.82,True
+47,The power button is broken.,Product Defect,Billing,0.3,False
+48,My discount was not applied.,Billing,Billing,0.82,True
+49,My order arrived three days late.,Delivery,Delivery,0.28,True
+50,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+51,My order arrived three days late.,Delivery,Delivery,0.28,True
+52,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+53,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+54,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+55,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+56,My discount was not applied.,Billing,Billing,0.82,True
+57,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+58,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+59,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+60,Delivery was postponed twice.,Delivery,Billing,0.28,False
+61,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+62,The parcel arrived at the wrong address.,Delivery,Delivery,0.44,True
+63,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+64,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+65,Part of my order was missing.,Order Fulfillment,Order Fulfillment,0.3,True
+66,The power button is broken.,Product Defect,Billing,0.3,False
+67,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+68,The product keeps switching off.,Product Defect,Positive Feedback,0.44,False
+69,Delivery was postponed twice.,Delivery,Billing,0.28,False
+70,Tracking stopped updating.,Delivery,Product Defect,0.29,False
+71,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+72,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+73,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+74,The product stopped working after two days.,Product Defect,Product Defect,0.28,True
+75,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+76,The power button is broken.,Product Defect,Billing,0.3,False
+77,I was charged twice.,Billing,Billing,0.4,True
+78,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+79,I was charged an additional fee.,Billing,Billing,0.47,True
+80,Great value for money.,Positive Feedback,Delivery,0.25,False
+81,I was charged an additional fee.,Billing,Billing,0.47,True
+82,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+83,The power button is broken.,Product Defect,Billing,0.3,False
+84,It overheats within minutes.,Product Defect,Unclassified,0.0,False
+85,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+86,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+87,The casing cracked during normal use.,Product Defect,Product Defect,0.6,True
+88,Great value for money.,Positive Feedback,Delivery,0.25,False
+89,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+90,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+91,Great value for money.,Positive Feedback,Delivery,0.25,False
+92,I was charged twice.,Billing,Billing,0.4,True
+93,The product stopped working after two days.,Product Defect,Product Defect,0.28,True
+94,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+95,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+96,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+97,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+98,Part of my order was missing.,Order Fulfillment,Order Fulfillment,0.3,True
+99,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+100,I received a different colour.,Order Fulfillment,Order Fulfillment,0.52,True
+101,The casing cracked during normal use.,Product Defect,Product Defect,0.6,True
+102,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+103,The courier never contacted me.,Delivery,Delivery,0.38,True
+104,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+105,The power button is broken.,Product Defect,Billing,0.3,False
+106,The product keeps switching off.,Product Defect,Positive Feedback,0.44,False
+107,The invoice amount is incorrect.,Billing,Billing,0.59,True
+108,The box was empty.,Order Fulfillment,Order Fulfillment,0.28,True
+109,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+110,Great value for money.,Positive Feedback,Delivery,0.25,False
+111,The courier never contacted me.,Delivery,Delivery,0.38,True
+112,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+113,Delivery was postponed twice.,Delivery,Billing,0.28,False
+114,The product keeps switching off.,Product Defect,Positive Feedback,0.44,False
+115,My refund is still pending.,Billing,Billing,0.29,True
+116,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+117,I received the wrong product.,Order Fulfillment,Delivery,0.34,False
+118,The casing cracked during normal use.,Product Defect,Product Defect,0.6,True
+119,I was charged an additional fee.,Billing,Billing,0.47,True
+120,Tracking stopped updating.,Delivery,Product Defect,0.29,False
+121,The product stopped working after two days.,Product Defect,Product Defect,0.28,True
+122,An accessory was missing.,Order Fulfillment,Order Fulfillment,0.46,True
+123,Great value for money.,Positive Feedback,Delivery,0.25,False
+124,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+125,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+126,The product keeps switching off.,Product Defect,Positive Feedback,0.44,False
+127,Tracking stopped updating.,Delivery,Product Defect,0.29,False
+128,I received the wrong product.,Order Fulfillment,Delivery,0.34,False
+129,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+130,The parcel arrived at the wrong address.,Delivery,Delivery,0.44,True
+131,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+132,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+133,Great value for money.,Positive Feedback,Delivery,0.25,False
+134,The invoice amount is incorrect.,Billing,Billing,0.59,True
+135,The box was empty.,Order Fulfillment,Order Fulfillment,0.28,True
+136,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+137,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+138,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+139,Great value for money.,Positive Feedback,Delivery,0.25,False
+140,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+141,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+142,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+143,It overheats within minutes.,Product Defect,Unclassified,0.0,False
+144,Great value for money.,Positive Feedback,Delivery,0.25,False
+145,The invoice amount is incorrect.,Billing,Billing,0.59,True
+146,Great value for money.,Positive Feedback,Delivery,0.25,False
+147,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+148,The courier never contacted me.,Delivery,Delivery,0.38,True
+149,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+150,Delivery was postponed twice.,Delivery,Billing,0.28,False
+151,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+152,The courier never contacted me.,Delivery,Delivery,0.38,True
+153,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+154,Part of my order was missing.,Order Fulfillment,Order Fulfillment,0.3,True
+155,Great value for money.,Positive Feedback,Delivery,0.25,False
+156,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+157,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+158,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+159,Part of my order was missing.,Order Fulfillment,Order Fulfillment,0.3,True
+160,It overheats within minutes.,Product Defect,Unclassified,0.0,False
+161,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+162,Great value for money.,Positive Feedback,Delivery,0.25,False
+163,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+164,The parcel arrived at the wrong address.,Delivery,Delivery,0.44,True
+165,The product stopped working after two days.,Product Defect,Product Defect,0.28,True
+166,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+167,I received a different colour.,Order Fulfillment,Order Fulfillment,0.52,True
+168,Great value for money.,Positive Feedback,Delivery,0.25,False
+169,My order arrived three days late.,Delivery,Delivery,0.28,True
+170,Delivery was postponed twice.,Delivery,Billing,0.28,False
+171,Great value for money.,Positive Feedback,Delivery,0.25,False
+172,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+173,The casing cracked during normal use.,Product Defect,Product Defect,0.6,True
+174,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+175,The product keeps switching off.,Product Defect,Positive Feedback,0.44,False
+176,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+177,Delivery was postponed twice.,Delivery,Billing,0.28,False
+178,The product keeps switching off.,Product Defect,Positive Feedback,0.44,False
+179,Great value for money.,Positive Feedback,Delivery,0.25,False
+180,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+181,I was charged twice.,Billing,Billing,0.4,True
+182,My refund is still pending.,Billing,Billing,0.29,True
+183,Great value for money.,Positive Feedback,Delivery,0.25,False
+184,The casing cracked during normal use.,Product Defect,Product Defect,0.6,True
+185,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+186,Great value for money.,Positive Feedback,Delivery,0.25,False
+187,My order arrived three days late.,Delivery,Delivery,0.28,True
+188,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+189,Great value for money.,Positive Feedback,Delivery,0.25,False
+190,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+191,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+192,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+193,My order arrived three days late.,Delivery,Delivery,0.28,True
+194,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+195,It overheats within minutes.,Product Defect,Unclassified,0.0,False
+196,Great value for money.,Positive Feedback,Delivery,0.25,False
+197,Great value for money.,Positive Feedback,Delivery,0.25,False
+198,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+199,I was charged twice.,Billing,Billing,0.4,True
+200,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+201,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+202,Part of my order was missing.,Order Fulfillment,Order Fulfillment,0.3,True
+203,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+204,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+205,Delivery was postponed twice.,Delivery,Billing,0.28,False
+206,The parcel arrived at the wrong address.,Delivery,Delivery,0.44,True
+207,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+208,The parcel arrived at the wrong address.,Delivery,Delivery,0.44,True
+209,The invoice amount is incorrect.,Billing,Billing,0.59,True
+210,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+211,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+212,Tracking stopped updating.,Delivery,Product Defect,0.29,False
+213,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+214,It overheats within minutes.,Product Defect,Unclassified,0.0,False
+215,Tracking stopped updating.,Delivery,Product Defect,0.29,False
+216,The power button is broken.,Product Defect,Billing,0.3,False
+217,The invoice amount is incorrect.,Billing,Billing,0.59,True
+218,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+219,The power button is broken.,Product Defect,Billing,0.3,False
+220,I was charged an additional fee.,Billing,Billing,0.47,True
+221,Great value for money.,Positive Feedback,Delivery,0.25,False
+222,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+223,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+224,The courier never contacted me.,Delivery,Delivery,0.38,True
+225,The courier never contacted me.,Delivery,Delivery,0.38,True
+226,The box was empty.,Order Fulfillment,Order Fulfillment,0.28,True
+227,I received a different colour.,Order Fulfillment,Order Fulfillment,0.52,True
+228,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+229,My order arrived three days late.,Delivery,Delivery,0.28,True
+230,The casing cracked during normal use.,Product Defect,Product Defect,0.6,True
+231,My order arrived three days late.,Delivery,Delivery,0.28,True
+232,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+233,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+234,Great value for money.,Positive Feedback,Delivery,0.25,False
+235,My order arrived three days late.,Delivery,Delivery,0.28,True
+236,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+237,Delivery was postponed twice.,Delivery,Billing,0.28,False
+238,Tracking stopped updating.,Delivery,Product Defect,0.29,False
+239,Great value for money.,Positive Feedback,Delivery,0.25,False
+240,The product stopped working after two days.,Product Defect,Product Defect,0.28,True
+241,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+242,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+243,The parcel arrived at the wrong address.,Delivery,Delivery,0.44,True
+244,Great value for money.,Positive Feedback,Delivery,0.25,False
+245,It overheats within minutes.,Product Defect,Unclassified,0.0,False
+246,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+247,The casing cracked during normal use.,Product Defect,Product Defect,0.6,True
+248,Great value for money.,Positive Feedback,Delivery,0.25,False
+249,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+250,The product keeps switching off.,Product Defect,Positive Feedback,0.44,False
+251,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+252,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+253,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+254,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+255,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+256,The power button is broken.,Product Defect,Billing,0.3,False
+257,I was charged twice.,Billing,Billing,0.4,True
+258,The parcel arrived at the wrong address.,Delivery,Delivery,0.44,True
+259,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+260,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+261,Part of my order was missing.,Order Fulfillment,Order Fulfillment,0.3,True
+262,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+263,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+264,I received the wrong product.,Order Fulfillment,Delivery,0.34,False
+265,Delivery was postponed twice.,Delivery,Billing,0.28,False
+266,My refund is still pending.,Billing,Billing,0.29,True
+267,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+268,Great value for money.,Positive Feedback,Delivery,0.25,False
+269,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+270,I was charged an additional fee.,Billing,Billing,0.47,True
+271,My order arrived three days late.,Delivery,Delivery,0.28,True
+272,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+273,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+274,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+275,The parcel arrived at the wrong address.,Delivery,Delivery,0.44,True
+276,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+277,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+278,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+279,I was charged an additional fee.,Billing,Billing,0.47,True
+280,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+281,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+282,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+283,The product stopped working after two days.,Product Defect,Product Defect,0.28,True
+284,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+285,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+286,The casing cracked during normal use.,Product Defect,Product Defect,0.6,True
+287,The power button is broken.,Product Defect,Billing,0.3,False
+288,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+289,Great value for money.,Positive Feedback,Delivery,0.25,False
+290,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+291,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+292,Great value for money.,Positive Feedback,Delivery,0.25,False
+293,Delivery was postponed twice.,Delivery,Billing,0.28,False
+294,Great value for money.,Positive Feedback,Delivery,0.25,False
+295,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+296,My refund is still pending.,Billing,Billing,0.29,True
+297,I received a different colour.,Order Fulfillment,Order Fulfillment,0.52,True
+298,The invoice amount is incorrect.,Billing,Billing,0.59,True
+299,The parcel arrived at the wrong address.,Delivery,Delivery,0.44,True
+300,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+301,The parcel arrived at the wrong address.,Delivery,Delivery,0.44,True
+302,The product keeps switching off.,Product Defect,Positive Feedback,0.44,False
+303,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+304,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+305,It overheats within minutes.,Product Defect,Unclassified,0.0,False
+306,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+307,Delivery was postponed twice.,Delivery,Billing,0.28,False
+308,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+309,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+310,The courier never contacted me.,Delivery,Delivery,0.38,True
+311,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+312,Great value for money.,Positive Feedback,Delivery,0.25,False
+313,The invoice amount is incorrect.,Billing,Billing,0.59,True
+314,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+315,The casing cracked during normal use.,Product Defect,Product Defect,0.6,True
+316,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+317,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+318,Great value for money.,Positive Feedback,Delivery,0.25,False
+319,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+320,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+321,My discount was not applied.,Billing,Billing,0.82,True
+322,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+323,Great value for money.,Positive Feedback,Delivery,0.25,False
+324,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+325,An accessory was missing.,Order Fulfillment,Order Fulfillment,0.46,True
+326,I was charged an additional fee.,Billing,Billing,0.47,True
+327,The casing cracked during normal use.,Product Defect,Product Defect,0.6,True
+328,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+329,Tracking stopped updating.,Delivery,Product Defect,0.29,False
+330,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+331,I received a different colour.,Order Fulfillment,Order Fulfillment,0.52,True
+332,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+333,The product keeps switching off.,Product Defect,Positive Feedback,0.44,False
+334,The power button is broken.,Product Defect,Billing,0.3,False
+335,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+336,Tracking stopped updating.,Delivery,Product Defect,0.29,False
+337,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+338,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+339,The power button is broken.,Product Defect,Billing,0.3,False
+340,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+341,My refund is still pending.,Billing,Billing,0.29,True
+342,The casing cracked during normal use.,Product Defect,Product Defect,0.6,True
+343,The product stopped working after two days.,Product Defect,Product Defect,0.28,True
+344,The power button is broken.,Product Defect,Billing,0.3,False
+345,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+346,The parcel arrived at the wrong address.,Delivery,Delivery,0.44,True
+347,My refund is still pending.,Billing,Billing,0.29,True
+348,The product stopped working after two days.,Product Defect,Product Defect,0.28,True
+349,The product keeps switching off.,Product Defect,Positive Feedback,0.44,False
+350,The courier never contacted me.,Delivery,Delivery,0.38,True
+351,The power button is broken.,Product Defect,Billing,0.3,False
+352,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+353,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+354,It overheats within minutes.,Product Defect,Unclassified,0.0,False
+355,I received the wrong product.,Order Fulfillment,Delivery,0.34,False
+356,Delivery was postponed twice.,Delivery,Billing,0.28,False
+357,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+358,The power button is broken.,Product Defect,Billing,0.3,False
+359,Part of my order was missing.,Order Fulfillment,Order Fulfillment,0.3,True
+360,Great value for money.,Positive Feedback,Delivery,0.25,False
+361,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+362,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+363,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+364,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+365,The invoice amount is incorrect.,Billing,Billing,0.59,True
+366,My refund is still pending.,Billing,Billing,0.29,True
+367,Delivery was postponed twice.,Delivery,Billing,0.28,False
+368,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+369,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+370,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+371,I received the wrong product.,Order Fulfillment,Delivery,0.34,False
+372,My refund is still pending.,Billing,Billing,0.29,True
+373,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+374,The casing cracked during normal use.,Product Defect,Product Defect,0.6,True
+375,Part of my order was missing.,Order Fulfillment,Order Fulfillment,0.3,True
+376,My refund is still pending.,Billing,Billing,0.29,True
+377,The power button is broken.,Product Defect,Billing,0.3,False
+378,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+379,The casing cracked during normal use.,Product Defect,Product Defect,0.6,True
+380,The parcel arrived at the wrong address.,Delivery,Delivery,0.44,True
+381,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+382,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+383,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+384,Tracking stopped updating.,Delivery,Product Defect,0.29,False
+385,The courier never contacted me.,Delivery,Delivery,0.38,True
+386,The parcel arrived at the wrong address.,Delivery,Delivery,0.44,True
+387,Part of my order was missing.,Order Fulfillment,Order Fulfillment,0.3,True
+388,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+389,Great value for money.,Positive Feedback,Delivery,0.25,False
+390,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+391,My order arrived three days late.,Delivery,Delivery,0.28,True
+392,I received a different colour.,Order Fulfillment,Order Fulfillment,0.52,True
+393,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+394,I received the wrong product.,Order Fulfillment,Delivery,0.34,False
+395,I received a different colour.,Order Fulfillment,Order Fulfillment,0.52,True
+396,It overheats within minutes.,Product Defect,Unclassified,0.0,False
+397,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+398,Tracking stopped updating.,Delivery,Product Defect,0.29,False
+399,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+400,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+401,The casing cracked during normal use.,Product Defect,Product Defect,0.6,True
+402,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+403,My order arrived three days late.,Delivery,Delivery,0.28,True
+404,It overheats within minutes.,Product Defect,Unclassified,0.0,False
+405,The power button is broken.,Product Defect,Billing,0.3,False
+406,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+407,The product stopped working after two days.,Product Defect,Product Defect,0.28,True
+408,I was charged an additional fee.,Billing,Billing,0.47,True
+409,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+410,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+411,I was charged an additional fee.,Billing,Billing,0.47,True
+412,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+413,The casing cracked during normal use.,Product Defect,Product Defect,0.6,True
+414,It overheats within minutes.,Product Defect,Unclassified,0.0,False
+415,Great value for money.,Positive Feedback,Delivery,0.25,False
+416,The parcel arrived at the wrong address.,Delivery,Delivery,0.44,True
+417,The box was empty.,Order Fulfillment,Order Fulfillment,0.28,True
+418,Great value for money.,Positive Feedback,Delivery,0.25,False
+419,I received a different colour.,Order Fulfillment,Order Fulfillment,0.52,True
+420,Great value for money.,Positive Feedback,Delivery,0.25,False
+421,The product keeps switching off.,Product Defect,Positive Feedback,0.44,False
+422,Delivery was postponed twice.,Delivery,Billing,0.28,False
+423,The product stopped working after two days.,Product Defect,Product Defect,0.28,True
+424,My order arrived three days late.,Delivery,Delivery,0.28,True
+425,The courier never contacted me.,Delivery,Delivery,0.38,True
+426,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+427,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+428,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+429,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+430,The product keeps switching off.,Product Defect,Positive Feedback,0.44,False
+431,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+432,The power button is broken.,Product Defect,Billing,0.3,False
+433,The power button is broken.,Product Defect,Billing,0.3,False
+434,I was charged an additional fee.,Billing,Billing,0.47,True
+435,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+436,The product stopped working after two days.,Product Defect,Product Defect,0.28,True
+437,The product keeps switching off.,Product Defect,Positive Feedback,0.44,False
+438,My order arrived three days late.,Delivery,Delivery,0.28,True
+439,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+440,Great value for money.,Positive Feedback,Delivery,0.25,False
+441,I received a different colour.,Order Fulfillment,Order Fulfillment,0.52,True
+442,I received the wrong product.,Order Fulfillment,Delivery,0.34,False
+443,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+444,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+445,The box was empty.,Order Fulfillment,Order Fulfillment,0.28,True
+446,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+447,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+448,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+449,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+450,The invoice amount is incorrect.,Billing,Billing,0.59,True
+451,Great value for money.,Positive Feedback,Delivery,0.25,False
+452,Delivery was postponed twice.,Delivery,Billing,0.28,False
+453,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+454,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+455,The product stopped working after two days.,Product Defect,Product Defect,0.28,True
+456,Great value for money.,Positive Feedback,Delivery,0.25,False
+457,Great value for money.,Positive Feedback,Delivery,0.25,False
+458,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+459,Tracking stopped updating.,Delivery,Product Defect,0.29,False
+460,My discount was not applied.,Billing,Billing,0.82,True
+461,Great value for money.,Positive Feedback,Delivery,0.25,False
+462,Part of my order was missing.,Order Fulfillment,Order Fulfillment,0.3,True
+463,Great value for money.,Positive Feedback,Delivery,0.25,False
+464,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+465,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+466,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+467,Great value for money.,Positive Feedback,Delivery,0.25,False
+468,The parcel arrived at the wrong address.,Delivery,Delivery,0.44,True
+469,Tracking stopped updating.,Delivery,Product Defect,0.29,False
+470,The box was empty.,Order Fulfillment,Order Fulfillment,0.28,True
+471,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+472,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+473,Great value for money.,Positive Feedback,Delivery,0.25,False
+474,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+475,The parcel arrived at the wrong address.,Delivery,Delivery,0.44,True
+476,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+477,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+478,It overheats within minutes.,Product Defect,Unclassified,0.0,False
+479,The casing cracked during normal use.,Product Defect,Product Defect,0.6,True
+480,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+481,My refund is still pending.,Billing,Billing,0.29,True
+482,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+483,Tracking stopped updating.,Delivery,Product Defect,0.29,False
+484,The courier never contacted me.,Delivery,Delivery,0.38,True
+485,The parcel arrived at the wrong address.,Delivery,Delivery,0.44,True
+486,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+487,I was charged an additional fee.,Billing,Billing,0.47,True
+488,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+489,The power button is broken.,Product Defect,Billing,0.3,False
+490,My refund is still pending.,Billing,Billing,0.29,True
+491,I was charged an additional fee.,Billing,Billing,0.47,True
+492,The box was empty.,Order Fulfillment,Order Fulfillment,0.28,True
+493,The product stopped working after two days.,Product Defect,Product Defect,0.28,True
+494,The product stopped working after two days.,Product Defect,Product Defect,0.28,True
+495,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+496,The courier never contacted me.,Delivery,Delivery,0.38,True
+497,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+498,The parcel arrived at the wrong address.,Delivery,Delivery,0.44,True
+499,Tracking stopped updating.,Delivery,Product Defect,0.29,False
+500,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+501,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+502,The box was empty.,Order Fulfillment,Order Fulfillment,0.28,True
+503,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+504,The product keeps switching off.,Product Defect,Positive Feedback,0.44,False
+505,It overheats within minutes.,Product Defect,Unclassified,0.0,False
+506,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+507,My order arrived three days late.,Delivery,Delivery,0.28,True
+508,An accessory was missing.,Order Fulfillment,Order Fulfillment,0.46,True
+509,It overheats within minutes.,Product Defect,Unclassified,0.0,False
+510,The courier never contacted me.,Delivery,Delivery,0.38,True
+511,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+512,Great value for money.,Positive Feedback,Delivery,0.25,False
+513,I received a different colour.,Order Fulfillment,Order Fulfillment,0.52,True
+514,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+515,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+516,Tracking stopped updating.,Delivery,Product Defect,0.29,False
+517,The parcel arrived at the wrong address.,Delivery,Delivery,0.44,True
+518,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+519,The power button is broken.,Product Defect,Billing,0.3,False
+520,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+521,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+522,The courier never contacted me.,Delivery,Delivery,0.38,True
+523,Great value for money.,Positive Feedback,Delivery,0.25,False
+524,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+525,It overheats within minutes.,Product Defect,Unclassified,0.0,False
+526,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+527,The casing cracked during normal use.,Product Defect,Product Defect,0.6,True
+528,My order arrived three days late.,Delivery,Delivery,0.28,True
+529,Tracking stopped updating.,Delivery,Product Defect,0.29,False
+530,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+531,The parcel arrived at the wrong address.,Delivery,Delivery,0.44,True
+532,Tracking stopped updating.,Delivery,Product Defect,0.29,False
+533,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+534,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+535,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+536,Part of my order was missing.,Order Fulfillment,Order Fulfillment,0.3,True
+537,Delivery was postponed twice.,Delivery,Billing,0.28,False
+538,Great value for money.,Positive Feedback,Delivery,0.25,False
+539,Tracking stopped updating.,Delivery,Product Defect,0.29,False
+540,I was charged an additional fee.,Billing,Billing,0.47,True
+541,The parcel arrived at the wrong address.,Delivery,Delivery,0.44,True
+542,The casing cracked during normal use.,Product Defect,Product Defect,0.6,True
+543,I received a different colour.,Order Fulfillment,Order Fulfillment,0.52,True
+544,Delivery was postponed twice.,Delivery,Billing,0.28,False
+545,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+546,My order arrived three days late.,Delivery,Delivery,0.28,True
+547,Great value for money.,Positive Feedback,Delivery,0.25,False
+548,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+549,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+550,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+551,Great value for money.,Positive Feedback,Delivery,0.25,False
+552,My order arrived three days late.,Delivery,Delivery,0.28,True
+553,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+554,The parcel arrived at the wrong address.,Delivery,Delivery,0.44,True
+555,The power button is broken.,Product Defect,Billing,0.3,False
+556,The courier never contacted me.,Delivery,Delivery,0.38,True
+557,The invoice amount is incorrect.,Billing,Billing,0.59,True
+558,The courier never contacted me.,Delivery,Delivery,0.38,True
+559,Tracking stopped updating.,Delivery,Product Defect,0.29,False
+560,My order arrived three days late.,Delivery,Delivery,0.28,True
+561,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+562,The product stopped working after two days.,Product Defect,Product Defect,0.28,True
+563,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+564,I was charged an additional fee.,Billing,Billing,0.47,True
+565,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+566,Delivery was postponed twice.,Delivery,Billing,0.28,False
+567,The product stopped working after two days.,Product Defect,Product Defect,0.28,True
+568,I received the wrong product.,Order Fulfillment,Delivery,0.34,False
+569,The courier never contacted me.,Delivery,Delivery,0.38,True
+570,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+571,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+572,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+573,Great value for money.,Positive Feedback,Delivery,0.25,False
+574,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+575,I was charged twice.,Billing,Billing,0.4,True
+576,The product stopped working after two days.,Product Defect,Product Defect,0.28,True
+577,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+578,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+579,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+580,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+581,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+582,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+583,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+584,The power button is broken.,Product Defect,Billing,0.3,False
+585,I was charged an additional fee.,Billing,Billing,0.47,True
+586,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+587,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+588,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+589,The courier never contacted me.,Delivery,Delivery,0.38,True
+590,It overheats within minutes.,Product Defect,Unclassified,0.0,False
+591,Great value for money.,Positive Feedback,Delivery,0.25,False
+592,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+593,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+594,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+595,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+596,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+597,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+598,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+599,Great value for money.,Positive Feedback,Delivery,0.25,False
+600,The courier never contacted me.,Delivery,Delivery,0.38,True
+601,The courier never contacted me.,Delivery,Delivery,0.38,True
+602,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+603,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+604,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+605,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+606,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+607,Great value for money.,Positive Feedback,Delivery,0.25,False
+608,The product keeps switching off.,Product Defect,Positive Feedback,0.44,False
+609,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+610,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+611,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+612,The casing cracked during normal use.,Product Defect,Product Defect,0.6,True
+613,Great value for money.,Positive Feedback,Delivery,0.25,False
+614,It overheats within minutes.,Product Defect,Unclassified,0.0,False
+615,The casing cracked during normal use.,Product Defect,Product Defect,0.6,True
+616,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+617,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+618,Great value for money.,Positive Feedback,Delivery,0.25,False
+619,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+620,The courier never contacted me.,Delivery,Delivery,0.38,True
+621,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+622,The product keeps switching off.,Product Defect,Positive Feedback,0.44,False
+623,Part of my order was missing.,Order Fulfillment,Order Fulfillment,0.3,True
+624,The casing cracked during normal use.,Product Defect,Product Defect,0.6,True
+625,Great value for money.,Positive Feedback,Delivery,0.25,False
+626,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+627,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+628,Great value for money.,Positive Feedback,Delivery,0.25,False
+629,The courier never contacted me.,Delivery,Delivery,0.38,True
+630,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+631,The invoice amount is incorrect.,Billing,Billing,0.59,True
+632,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+633,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+634,My refund is still pending.,Billing,Billing,0.29,True
+635,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+636,My discount was not applied.,Billing,Billing,0.82,True
+637,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+638,The parcel arrived at the wrong address.,Delivery,Delivery,0.44,True
+639,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+640,Delivery was postponed twice.,Delivery,Billing,0.28,False
+641,Great value for money.,Positive Feedback,Delivery,0.25,False
+642,I was charged an additional fee.,Billing,Billing,0.47,True
+643,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+644,Tracking stopped updating.,Delivery,Product Defect,0.29,False
+645,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+646,Great value for money.,Positive Feedback,Delivery,0.25,False
+647,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+648,Delivery was postponed twice.,Delivery,Billing,0.28,False
+649,Delivery was postponed twice.,Delivery,Billing,0.28,False
+650,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+651,Delivery was postponed twice.,Delivery,Billing,0.28,False
+652,Part of my order was missing.,Order Fulfillment,Order Fulfillment,0.3,True
+653,I received the wrong product.,Order Fulfillment,Delivery,0.34,False
+654,Great value for money.,Positive Feedback,Delivery,0.25,False
+655,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+656,The product keeps switching off.,Product Defect,Positive Feedback,0.44,False
+657,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+658,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+659,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+660,Tracking stopped updating.,Delivery,Product Defect,0.29,False
+661,I received a different colour.,Order Fulfillment,Order Fulfillment,0.52,True
+662,Great value for money.,Positive Feedback,Delivery,0.25,False
+663,My order arrived three days late.,Delivery,Delivery,0.28,True
+664,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+665,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+666,The courier never contacted me.,Delivery,Delivery,0.38,True
+667,The invoice amount is incorrect.,Billing,Billing,0.59,True
+668,The power button is broken.,Product Defect,Billing,0.3,False
+669,The invoice amount is incorrect.,Billing,Billing,0.59,True
+670,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+671,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+672,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+673,Great value for money.,Positive Feedback,Delivery,0.25,False
+674,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+675,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+676,I was charged twice.,Billing,Billing,0.4,True
+677,My refund is still pending.,Billing,Billing,0.29,True
+678,Tracking stopped updating.,Delivery,Product Defect,0.29,False
+679,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+680,I was charged twice.,Billing,Billing,0.4,True
+681,The product stopped working after two days.,Product Defect,Product Defect,0.28,True
+682,Great value for money.,Positive Feedback,Delivery,0.25,False
+683,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+684,I was charged an additional fee.,Billing,Billing,0.47,True
+685,The power button is broken.,Product Defect,Billing,0.3,False
+686,The power button is broken.,Product Defect,Billing,0.3,False
+687,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+688,My order arrived three days late.,Delivery,Delivery,0.28,True
+689,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+690,It overheats within minutes.,Product Defect,Unclassified,0.0,False
+691,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+692,Great value for money.,Positive Feedback,Delivery,0.25,False
+693,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+694,I was charged twice.,Billing,Billing,0.4,True
+695,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+696,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+697,Great value for money.,Positive Feedback,Delivery,0.25,False
+698,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+699,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+700,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+701,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+702,Tracking stopped updating.,Delivery,Product Defect,0.29,False
+703,The courier never contacted me.,Delivery,Delivery,0.38,True
+704,My order arrived three days late.,Delivery,Delivery,0.28,True
+705,The casing cracked during normal use.,Product Defect,Product Defect,0.6,True
+706,My order arrived three days late.,Delivery,Delivery,0.28,True
+707,The casing cracked during normal use.,Product Defect,Product Defect,0.6,True
+708,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+709,My order arrived three days late.,Delivery,Delivery,0.28,True
+710,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+711,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+712,The box was empty.,Order Fulfillment,Order Fulfillment,0.28,True
+713,The product keeps switching off.,Product Defect,Positive Feedback,0.44,False
+714,The product keeps switching off.,Product Defect,Positive Feedback,0.44,False
+715,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+716,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+717,Great value for money.,Positive Feedback,Delivery,0.25,False
+718,My discount was not applied.,Billing,Billing,0.82,True
+719,Great value for money.,Positive Feedback,Delivery,0.25,False
+720,Great value for money.,Positive Feedback,Delivery,0.25,False
+721,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+722,It overheats within minutes.,Product Defect,Unclassified,0.0,False
+723,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+724,Delivery was postponed twice.,Delivery,Billing,0.28,False
+725,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+726,The invoice amount is incorrect.,Billing,Billing,0.59,True
+727,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+728,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+729,The product stopped working after two days.,Product Defect,Product Defect,0.28,True
+730,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+731,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+732,Great value for money.,Positive Feedback,Delivery,0.25,False
+733,The courier never contacted me.,Delivery,Delivery,0.38,True
+734,It overheats within minutes.,Product Defect,Unclassified,0.0,False
+735,The casing cracked during normal use.,Product Defect,Product Defect,0.6,True
+736,The product keeps switching off.,Product Defect,Positive Feedback,0.44,False
+737,Tracking stopped updating.,Delivery,Product Defect,0.29,False
+738,I received a different colour.,Order Fulfillment,Order Fulfillment,0.52,True
+739,I received a different colour.,Order Fulfillment,Order Fulfillment,0.52,True
+740,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+741,The parcel arrived at the wrong address.,Delivery,Delivery,0.44,True
+742,Great value for money.,Positive Feedback,Delivery,0.25,False
+743,I was charged an additional fee.,Billing,Billing,0.47,True
+744,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+745,Delivery was postponed twice.,Delivery,Billing,0.28,False
+746,I was charged twice.,Billing,Billing,0.4,True
+747,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+748,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+749,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+750,It overheats within minutes.,Product Defect,Unclassified,0.0,False
+751,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+752,I received the wrong product.,Order Fulfillment,Delivery,0.34,False
+753,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+754,Great value for money.,Positive Feedback,Delivery,0.25,False
+755,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+756,It overheats within minutes.,Product Defect,Unclassified,0.0,False
+757,The product stopped working after two days.,Product Defect,Product Defect,0.28,True
+758,Delivery was postponed twice.,Delivery,Billing,0.28,False
+759,Tracking stopped updating.,Delivery,Product Defect,0.29,False
+760,I was charged an additional fee.,Billing,Billing,0.47,True
+761,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+762,The box was empty.,Order Fulfillment,Order Fulfillment,0.28,True
+763,My discount was not applied.,Billing,Billing,0.82,True
+764,My refund is still pending.,Billing,Billing,0.29,True
+765,The casing cracked during normal use.,Product Defect,Product Defect,0.6,True
+766,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+767,My order arrived three days late.,Delivery,Delivery,0.28,True
+768,Great value for money.,Positive Feedback,Delivery,0.25,False
+769,The power button is broken.,Product Defect,Billing,0.3,False
+770,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+771,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+772,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+773,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+774,My order arrived three days late.,Delivery,Delivery,0.28,True
+775,Great value for money.,Positive Feedback,Delivery,0.25,False
+776,It overheats within minutes.,Product Defect,Unclassified,0.0,False
+777,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+778,I was charged an additional fee.,Billing,Billing,0.47,True
+779,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+780,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+781,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+782,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+783,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+784,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+785,The parcel arrived at the wrong address.,Delivery,Delivery,0.44,True
+786,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+787,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+788,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+789,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+790,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+791,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+792,The power button is broken.,Product Defect,Billing,0.3,False
+793,The power button is broken.,Product Defect,Billing,0.3,False
+794,Great value for money.,Positive Feedback,Delivery,0.25,False
+795,The product stopped working after two days.,Product Defect,Product Defect,0.28,True
+796,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+797,Delivery was postponed twice.,Delivery,Billing,0.28,False
+798,The product stopped working after two days.,Product Defect,Product Defect,0.28,True
+799,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+800,The product keeps switching off.,Product Defect,Positive Feedback,0.44,False
+801,Great value for money.,Positive Feedback,Delivery,0.25,False
+802,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+803,The product keeps switching off.,Product Defect,Positive Feedback,0.44,False
+804,Delivery was postponed twice.,Delivery,Billing,0.28,False
+805,The box was empty.,Order Fulfillment,Order Fulfillment,0.28,True
+806,I received the wrong product.,Order Fulfillment,Delivery,0.34,False
+807,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+808,An accessory was missing.,Order Fulfillment,Order Fulfillment,0.46,True
+809,The parcel arrived at the wrong address.,Delivery,Delivery,0.44,True
+810,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+811,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+812,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+813,The casing cracked during normal use.,Product Defect,Product Defect,0.6,True
+814,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+815,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+816,Part of my order was missing.,Order Fulfillment,Order Fulfillment,0.3,True
+817,The parcel arrived at the wrong address.,Delivery,Delivery,0.44,True
+818,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+819,Tracking stopped updating.,Delivery,Product Defect,0.29,False
+820,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+821,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+822,Great value for money.,Positive Feedback,Delivery,0.25,False
+823,Great value for money.,Positive Feedback,Delivery,0.25,False
+824,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+825,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+826,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+827,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+828,Tracking stopped updating.,Delivery,Product Defect,0.29,False
+829,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+830,The courier never contacted me.,Delivery,Delivery,0.38,True
+831,It overheats within minutes.,Product Defect,Unclassified,0.0,False
+832,It overheats within minutes.,Product Defect,Unclassified,0.0,False
+833,Great value for money.,Positive Feedback,Delivery,0.25,False
+834,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+835,The parcel arrived at the wrong address.,Delivery,Delivery,0.44,True
+836,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+837,My refund is still pending.,Billing,Billing,0.29,True
+838,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+839,Delivery was postponed twice.,Delivery,Billing,0.28,False
+840,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+841,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+842,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+843,The power button is broken.,Product Defect,Billing,0.3,False
+844,Great value for money.,Positive Feedback,Delivery,0.25,False
+845,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+846,Delivery was postponed twice.,Delivery,Billing,0.28,False
+847,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+848,It overheats within minutes.,Product Defect,Unclassified,0.0,False
+849,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+850,Great value for money.,Positive Feedback,Delivery,0.25,False
+851,Great value for money.,Positive Feedback,Delivery,0.25,False
+852,The casing cracked during normal use.,Product Defect,Product Defect,0.6,True
+853,The casing cracked during normal use.,Product Defect,Product Defect,0.6,True
+854,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+855,The product keeps switching off.,Product Defect,Positive Feedback,0.44,False
+856,The product keeps switching off.,Product Defect,Positive Feedback,0.44,False
+857,My discount was not applied.,Billing,Billing,0.82,True
+858,The product keeps switching off.,Product Defect,Positive Feedback,0.44,False
+859,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+860,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+861,My refund is still pending.,Billing,Billing,0.29,True
+862,I was charged an additional fee.,Billing,Billing,0.47,True
+863,An accessory was missing.,Order Fulfillment,Order Fulfillment,0.46,True
+864,Great value for money.,Positive Feedback,Delivery,0.25,False
+865,Tracking stopped updating.,Delivery,Product Defect,0.29,False
+866,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+867,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+868,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+869,The parcel arrived at the wrong address.,Delivery,Delivery,0.44,True
+870,Great value for money.,Positive Feedback,Delivery,0.25,False
+871,The product keeps switching off.,Product Defect,Positive Feedback,0.44,False
+872,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+873,The casing cracked during normal use.,Product Defect,Product Defect,0.6,True
+874,Delivery was postponed twice.,Delivery,Billing,0.28,False
+875,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+876,I was charged twice.,Billing,Billing,0.4,True
+877,My order arrived three days late.,Delivery,Delivery,0.28,True
+878,The parcel arrived at the wrong address.,Delivery,Delivery,0.44,True
+879,Tracking stopped updating.,Delivery,Product Defect,0.29,False
+880,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+881,My refund is still pending.,Billing,Billing,0.29,True
+882,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+883,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+884,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+885,The casing cracked during normal use.,Product Defect,Product Defect,0.6,True
+886,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+887,The parcel arrived at the wrong address.,Delivery,Delivery,0.44,True
+888,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+889,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+890,Great value for money.,Positive Feedback,Delivery,0.25,False
+891,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+892,The parcel arrived at the wrong address.,Delivery,Delivery,0.44,True
+893,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+894,My discount was not applied.,Billing,Billing,0.82,True
+895,The product stopped working after two days.,Product Defect,Product Defect,0.28,True
+896,Part of my order was missing.,Order Fulfillment,Order Fulfillment,0.3,True
+897,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+898,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+899,The power button is broken.,Product Defect,Billing,0.3,False
+900,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+901,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+902,The courier never contacted me.,Delivery,Delivery,0.38,True
+903,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+904,It overheats within minutes.,Product Defect,Unclassified,0.0,False
+905,The power button is broken.,Product Defect,Billing,0.3,False
+906,The parcel arrived at the wrong address.,Delivery,Delivery,0.44,True
+907,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+908,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+909,Great value for money.,Positive Feedback,Delivery,0.25,False
+910,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+911,Tracking stopped updating.,Delivery,Product Defect,0.29,False
+912,My discount was not applied.,Billing,Billing,0.82,True
+913,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+914,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+915,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+916,Tracking stopped updating.,Delivery,Product Defect,0.29,False
+917,I was charged an additional fee.,Billing,Billing,0.47,True
+918,Delivery was postponed twice.,Delivery,Billing,0.28,False
+919,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+920,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+921,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+922,The parcel arrived at the wrong address.,Delivery,Delivery,0.44,True
+923,The box was empty.,Order Fulfillment,Order Fulfillment,0.28,True
+924,Part of my order was missing.,Order Fulfillment,Order Fulfillment,0.3,True
+925,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+926,I received the wrong product.,Order Fulfillment,Delivery,0.34,False
+927,The parcel arrived at the wrong address.,Delivery,Delivery,0.44,True
+928,I was charged an additional fee.,Billing,Billing,0.47,True
+929,Great value for money.,Positive Feedback,Delivery,0.25,False
+930,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+931,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+932,My refund is still pending.,Billing,Billing,0.29,True
+933,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+934,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+935,The product keeps switching off.,Product Defect,Positive Feedback,0.44,False
+936,Delivery was postponed twice.,Delivery,Billing,0.28,False
+937,The product keeps switching off.,Product Defect,Positive Feedback,0.44,False
+938,I received a different colour.,Order Fulfillment,Order Fulfillment,0.52,True
+939,Great value for money.,Positive Feedback,Delivery,0.25,False
+940,Great value for money.,Positive Feedback,Delivery,0.25,False
+941,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+942,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+943,The box was empty.,Order Fulfillment,Order Fulfillment,0.28,True
+944,Great value for money.,Positive Feedback,Delivery,0.25,False
+945,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+946,My refund is still pending.,Billing,Billing,0.29,True
+947,The product keeps switching off.,Product Defect,Positive Feedback,0.44,False
+948,Great value for money.,Positive Feedback,Delivery,0.25,False
+949,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+950,It overheats within minutes.,Product Defect,Unclassified,0.0,False
+951,The product keeps switching off.,Product Defect,Positive Feedback,0.44,False
+952,The product stopped working after two days.,Product Defect,Product Defect,0.28,True
+953,Great value for money.,Positive Feedback,Delivery,0.25,False
+954,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+955,Great value for money.,Positive Feedback,Delivery,0.25,False
+956,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+957,The product stopped working after two days.,Product Defect,Product Defect,0.28,True
+958,It overheats within minutes.,Product Defect,Unclassified,0.0,False
+959,I was charged twice.,Billing,Billing,0.4,True
+960,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+961,Great value for money.,Positive Feedback,Delivery,0.25,False
+962,The power button is broken.,Product Defect,Billing,0.3,False
+963,The casing cracked during normal use.,Product Defect,Product Defect,0.6,True
+964,I received a different colour.,Order Fulfillment,Order Fulfillment,0.52,True
+965,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+966,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+967,The casing cracked during normal use.,Product Defect,Product Defect,0.6,True
+968,Part of my order was missing.,Order Fulfillment,Order Fulfillment,0.3,True
+969,Tracking stopped updating.,Delivery,Product Defect,0.29,False
+970,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+971,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+972,It overheats within minutes.,Product Defect,Unclassified,0.0,False
+973,My order arrived three days late.,Delivery,Delivery,0.28,True
+974,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+975,It overheats within minutes.,Product Defect,Unclassified,0.0,False
+976,Great value for money.,Positive Feedback,Delivery,0.25,False
+977,The courier never contacted me.,Delivery,Delivery,0.38,True
+978,Part of my order was missing.,Order Fulfillment,Order Fulfillment,0.3,True
+979,The casing cracked during normal use.,Product Defect,Product Defect,0.6,True
+980,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+981,An accessory was missing.,Order Fulfillment,Order Fulfillment,0.46,True
+982,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+983,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+984,The product keeps switching off.,Product Defect,Positive Feedback,0.44,False
+985,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+986,The power button is broken.,Product Defect,Billing,0.3,False
+987,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+988,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+989,Great value for money.,Positive Feedback,Delivery,0.25,False
+990,The parcel arrived at the wrong address.,Delivery,Delivery,0.44,True
+991,My order arrived three days late.,Delivery,Delivery,0.28,True
+992,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+993,I was charged twice.,Billing,Billing,0.4,True
+994,My order arrived three days late.,Delivery,Delivery,0.28,True
+995,Delivery was postponed twice.,Delivery,Billing,0.28,False
+996,The product keeps switching off.,Product Defect,Positive Feedback,0.44,False
+997,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+998,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+999,My discount was not applied.,Billing,Billing,0.82,True
+1000,I was charged an additional fee.,Billing,Billing,0.47,True
+1001,The product keeps switching off.,Product Defect,Positive Feedback,0.44,False
+1002,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+1003,The power button is broken.,Product Defect,Billing,0.3,False
+1004,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+1005,The box was empty.,Order Fulfillment,Order Fulfillment,0.28,True
+1006,It overheats within minutes.,Product Defect,Unclassified,0.0,False
+1007,Great value for money.,Positive Feedback,Delivery,0.25,False
+1008,The product keeps switching off.,Product Defect,Positive Feedback,0.44,False
+1009,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+1010,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+1011,Great value for money.,Positive Feedback,Delivery,0.25,False
+1012,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+1013,An accessory was missing.,Order Fulfillment,Order Fulfillment,0.46,True
+1014,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+1015,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+1016,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+1017,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+1018,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+1019,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+1020,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+1021,The product keeps switching off.,Product Defect,Positive Feedback,0.44,False
+1022,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+1023,An accessory was missing.,Order Fulfillment,Order Fulfillment,0.46,True
+1024,The product keeps switching off.,Product Defect,Positive Feedback,0.44,False
+1025,The casing cracked during normal use.,Product Defect,Product Defect,0.6,True
+1026,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+1027,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+1028,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+1029,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+1030,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+1031,Great value for money.,Positive Feedback,Delivery,0.25,False
+1032,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+1033,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+1034,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+1035,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+1036,Great value for money.,Positive Feedback,Delivery,0.25,False
+1037,My order arrived three days late.,Delivery,Delivery,0.28,True
+1038,Great value for money.,Positive Feedback,Delivery,0.25,False
+1039,My order arrived three days late.,Delivery,Delivery,0.28,True
+1040,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+1041,The casing cracked during normal use.,Product Defect,Product Defect,0.6,True
+1042,Great value for money.,Positive Feedback,Delivery,0.25,False
+1043,It overheats within minutes.,Product Defect,Unclassified,0.0,False
+1044,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+1045,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+1046,It overheats within minutes.,Product Defect,Unclassified,0.0,False
+1047,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+1048,Great value for money.,Positive Feedback,Delivery,0.25,False
+1049,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+1050,Great value for money.,Positive Feedback,Delivery,0.25,False
+1051,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+1052,The product stopped working after two days.,Product Defect,Product Defect,0.28,True
+1053,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+1054,Delivery was postponed twice.,Delivery,Billing,0.28,False
+1055,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+1056,The product keeps switching off.,Product Defect,Positive Feedback,0.44,False
+1057,Great value for money.,Positive Feedback,Delivery,0.25,False
+1058,The product stopped working after two days.,Product Defect,Product Defect,0.28,True
+1059,Part of my order was missing.,Order Fulfillment,Order Fulfillment,0.3,True
+1060,I was charged an additional fee.,Billing,Billing,0.47,True
+1061,Great value for money.,Positive Feedback,Delivery,0.25,False
+1062,Great value for money.,Positive Feedback,Delivery,0.25,False
+1063,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+1064,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+1065,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+1066,The power button is broken.,Product Defect,Billing,0.3,False
+1067,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+1068,Great value for money.,Positive Feedback,Delivery,0.25,False
+1069,The box was empty.,Order Fulfillment,Order Fulfillment,0.28,True
+1070,The casing cracked during normal use.,Product Defect,Product Defect,0.6,True
+1071,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+1072,Tracking stopped updating.,Delivery,Product Defect,0.29,False
+1073,My order arrived three days late.,Delivery,Delivery,0.28,True
+1074,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+1075,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+1076,An accessory was missing.,Order Fulfillment,Order Fulfillment,0.46,True
+1077,The casing cracked during normal use.,Product Defect,Product Defect,0.6,True
+1078,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+1079,Great value for money.,Positive Feedback,Delivery,0.25,False
+1080,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+1081,I was charged twice.,Billing,Billing,0.4,True
+1082,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+1083,Part of my order was missing.,Order Fulfillment,Order Fulfillment,0.3,True
+1084,Tracking stopped updating.,Delivery,Product Defect,0.29,False
+1085,The product stopped working after two days.,Product Defect,Product Defect,0.28,True
+1086,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+1087,The power button is broken.,Product Defect,Billing,0.3,False
+1088,The courier never contacted me.,Delivery,Delivery,0.38,True
+1089,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+1090,I was charged twice.,Billing,Billing,0.4,True
+1091,Great value for money.,Positive Feedback,Delivery,0.25,False
+1092,Tracking stopped updating.,Delivery,Product Defect,0.29,False
+1093,My order arrived three days late.,Delivery,Delivery,0.28,True
+1094,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+1095,My order arrived three days late.,Delivery,Delivery,0.28,True
+1096,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+1097,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+1098,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+1099,I was charged twice.,Billing,Billing,0.4,True
+1100,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+1101,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+1102,Great value for money.,Positive Feedback,Delivery,0.25,False
+1103,The invoice amount is incorrect.,Billing,Billing,0.59,True
+1104,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+1105,Great value for money.,Positive Feedback,Delivery,0.25,False
+1106,I received a different colour.,Order Fulfillment,Order Fulfillment,0.52,True
+1107,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+1108,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+1109,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+1110,It overheats within minutes.,Product Defect,Unclassified,0.0,False
+1111,Great value for money.,Positive Feedback,Delivery,0.25,False
+1112,The product stopped working after two days.,Product Defect,Product Defect,0.28,True
+1113,I received the wrong product.,Order Fulfillment,Delivery,0.34,False
+1114,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+1115,The courier never contacted me.,Delivery,Delivery,0.38,True
+1116,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+1117,The box was empty.,Order Fulfillment,Order Fulfillment,0.28,True
+1118,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+1119,I was charged twice.,Billing,Billing,0.4,True
+1120,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+1121,Great value for money.,Positive Feedback,Delivery,0.25,False
+1122,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+1123,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+1124,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+1125,The invoice amount is incorrect.,Billing,Billing,0.59,True
+1126,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+1127,The parcel arrived at the wrong address.,Delivery,Delivery,0.44,True
+1128,Delivery was postponed twice.,Delivery,Billing,0.28,False
+1129,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+1130,The invoice amount is incorrect.,Billing,Billing,0.59,True
+1131,The casing cracked during normal use.,Product Defect,Product Defect,0.6,True
+1132,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+1133,Great value for money.,Positive Feedback,Delivery,0.25,False
+1134,Tracking stopped updating.,Delivery,Product Defect,0.29,False
+1135,Great value for money.,Positive Feedback,Delivery,0.25,False
+1136,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+1137,Great value for money.,Positive Feedback,Delivery,0.25,False
+1138,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+1139,Great value for money.,Positive Feedback,Delivery,0.25,False
+1140,The invoice amount is incorrect.,Billing,Billing,0.59,True
+1141,Tracking stopped updating.,Delivery,Product Defect,0.29,False
+1142,Delivery was postponed twice.,Delivery,Billing,0.28,False
+1143,Great value for money.,Positive Feedback,Delivery,0.25,False
+1144,The invoice amount is incorrect.,Billing,Billing,0.59,True
+1145,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+1146,The box was empty.,Order Fulfillment,Order Fulfillment,0.28,True
+1147,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+1148,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+1149,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+1150,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+1151,The box was empty.,Order Fulfillment,Order Fulfillment,0.28,True
+1152,My discount was not applied.,Billing,Billing,0.82,True
+1153,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+1154,The casing cracked during normal use.,Product Defect,Product Defect,0.6,True
+1155,Great value for money.,Positive Feedback,Delivery,0.25,False
+1156,I was charged twice.,Billing,Billing,0.4,True
+1157,The parcel arrived at the wrong address.,Delivery,Delivery,0.44,True
+1158,Great value for money.,Positive Feedback,Delivery,0.25,False
+1159,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+1160,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+1161,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+1162,Great value for money.,Positive Feedback,Delivery,0.25,False
+1163,Great value for money.,Positive Feedback,Delivery,0.25,False
+1164,The box was empty.,Order Fulfillment,Order Fulfillment,0.28,True
+1165,Great value for money.,Positive Feedback,Delivery,0.25,False
+1166,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+1167,Great value for money.,Positive Feedback,Delivery,0.25,False
+1168,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+1169,An accessory was missing.,Order Fulfillment,Order Fulfillment,0.46,True
+1170,The casing cracked during normal use.,Product Defect,Product Defect,0.6,True
+1171,My discount was not applied.,Billing,Billing,0.82,True
+1172,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+1173,Tracking stopped updating.,Delivery,Product Defect,0.29,False
+1174,My refund is still pending.,Billing,Billing,0.29,True
+1175,I was charged twice.,Billing,Billing,0.4,True
+1176,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+1177,The box was empty.,Order Fulfillment,Order Fulfillment,0.28,True
+1178,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+1179,I received the wrong product.,Order Fulfillment,Delivery,0.34,False
+1180,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+1181,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+1182,An accessory was missing.,Order Fulfillment,Order Fulfillment,0.46,True
+1183,Great value for money.,Positive Feedback,Delivery,0.25,False
+1184,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+1185,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+1186,The product keeps switching off.,Product Defect,Positive Feedback,0.44,False
+1187,Excellent product quality.,Positive Feedback,Positive Feedback,0.38,True
+1188,Tracking stopped updating.,Delivery,Product Defect,0.29,False
+1189,Great value for money.,Positive Feedback,Delivery,0.25,False
+1190,Great value for money.,Positive Feedback,Delivery,0.25,False
+1191,I was charged an additional fee.,Billing,Billing,0.47,True
+1192,Great value for money.,Positive Feedback,Delivery,0.25,False
+1193,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+1194,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+1195,I am very satisfied with my purchase.,Positive Feedback,Positive Feedback,0.72,True
+1196,The product keeps switching off.,Product Defect,Positive Feedback,0.44,False
+1197,Everything works perfectly.,Positive Feedback,Unclassified,0.0,False
+1198,I received the wrong product.,Order Fulfillment,Delivery,0.34,False
+1199,I would definitely purchase again.,Positive Feedback,Positive Feedback,0.23,True
+1200,I was charged twice.,Billing,Billing,0.4,True
