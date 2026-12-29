@@ -1,5 +1,7 @@
 # BazaarPulse: Retail Intelligence AI Platform
 
+**Live Demo:** [Open Retail Intelligence AI](https://retail-intelligence-ai-rohamakulsoom789-7163.vercel.app)
+
 AI-powered retail analytics and decision support for a Pakistani retailer. BazaarPulse turns sales data, customer reviews and company policies into dashboards, cited policy answers and recommendations.
 
 ## Features
@@ -59,6 +61,8 @@ Open http://127.0.0.1:8000.
 Never commit your `.env` file.
 
 ## Deployment
+
+**Live application:** https://retail-intelligence-ai-rohamakulsoom789-7163.vercel.app
 
 `app.py` and `vercel.json` configure Vercel. Add `GEMINI_API_KEY` in the project's environment variables. The root `requirements.txt` leaves out ChromaDB and Sentence Transformers, so the Vercel build uses keyword search instead of semantic search.
 
