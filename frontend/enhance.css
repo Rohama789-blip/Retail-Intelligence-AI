@@ -30,3 +30,51 @@ body{background-image:radial-gradient(900px 420px at 100% 0,#7c3aed1a,transparen
 @media print{body{background:none}.page-heading{background:none;box-shadow:none;color:#000}.page-heading h1,.page-heading p,.page-heading .eyebrow{color:#000}}
 .sidebar .brand-copy strong{color:#fff}.sidebar .brand-copy strong span{color:#a5b4fc}
 .sidebar .profile b{color:#fff}
+
+
+/* Mobile overflow and content-fit corrections */
+html,body{width:100%;max-width:100%;overflow-x:hidden}
+.app-shell,.main-shell,.content,#page{width:100%;max-width:100%;min-width:0}
+.main-shell{min-width:0}
+.content>*{min-width:0;max-width:100%}
+.grid{grid-template-columns:repeat(12,minmax(0,1fr))}
+.panel,.kpi,.panel-head,.page-heading,.chat-layout,.chat-panel{min-width:0}
+.panel{overflow:hidden}
+.chart{width:100%;max-width:100%;min-width:0;overflow:hidden}
+@media(max-width:780px){
+  .content{width:100%;padding:18px 12px 14px}
+  .page-heading{width:100%;padding:18px 16px;gap:14px}
+  .page-heading>div:first-child{min-width:0;width:100%}
+  .page-heading h1,.page-heading p{overflow-wrap:anywhere}
+  .heading-actions{display:flex;flex-wrap:wrap;max-width:100%}
+  .heading-actions .btn{min-width:0;white-space:normal}
+  .grid{grid-template-columns:minmax(0,1fr);gap:11px}
+  .grid>[class*="span-"]{grid-column:1/-1;min-width:0}
+  .panel,.kpi{width:100%;min-width:0}
+  .panel-head{flex-wrap:wrap}
+  .chart,.chart.tall,.chart.compact{height:260px;width:100%;max-width:100%}
+  .filter-bar>*{min-width:0;max-width:100%}
+  .filter-bar input,.filter-bar select,.field{max-width:100%}
+  .toolbar>*{min-width:0;max-width:100%}
+  .table-wrap{width:100%;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .chat-layout{grid-template-columns:minmax(0,1fr)}
+  .chat-panel{width:100%;min-height:0}
+  .chat-messages{min-width:0}
+  .chat-bubble{max-width:94%;overflow-wrap:anywhere}
+  .footer{min-width:0}
+  .global-search{min-width:0;max-width:48vw}
+  .global-search input{min-width:0}
+}
+@media(max-width:420px){
+  .content{padding-left:10px;padding-right:10px}
+  .topbar{padding-left:10px;padding-right:10px}
+  .global-search{width:42vw}
+  .global-search kbd{display:none}
+  .page-heading{padding:16px 13px}
+  .page-heading h1{font-size:20px}
+  .panel{padding:12px}
+  .chart,.chart.tall,.chart.compact{height:230px}
+  .filter-bar{gap:6px;padding:9px}
+  .filter-bar input,.filter-bar select,.field{width:100%}
+  .heading-actions .btn{flex:1}
+}
