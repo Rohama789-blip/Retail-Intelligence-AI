@@ -78,3 +78,24 @@ html,body{width:100%;max-width:100%;overflow-x:hidden}
   .filter-bar input,.filter-bar select,.field{width:100%}
   .heading-actions .btn{flex:1}
 }
+
+
+/* Mobile top header: prevent search and controls from clipping */
+@media(max-width:780px){
+  .mobile-top{width:100%;min-width:0;padding:0 12px;gap:10px}
+  .mobile-top .icon-btn{flex:0 0 35px}
+  .mobile-top strong{flex:1;min-width:0;text-align:center;white-space:nowrap}
+  .topbar{width:100%;min-width:0;height:auto;min-height:55px;padding:10px 12px;gap:10px;flex-wrap:wrap}
+  .breadcrumbs{min-width:0;flex:1 1 100%;white-space:normal;overflow-wrap:anywhere}
+  .top-actions{width:100%;min-width:0;display:flex;gap:7px;flex-wrap:nowrap}
+  .global-search{width:auto;max-width:none;min-width:0;flex:1 1 auto}
+  .global-search input{min-width:0;width:100%}
+  .top-actions .icon-btn{flex:0 0 35px}
+}
+@media(max-width:420px){
+  .mobile-top{padding:0 9px;gap:7px}
+  .topbar{padding:9px 10px}
+  .top-actions{gap:6px}
+  .global-search{flex:1 1 0;width:auto}
+  .breadcrumbs{font-size:11px}
+}
